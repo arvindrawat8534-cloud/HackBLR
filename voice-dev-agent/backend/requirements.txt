@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+qdrant-client
+langchain
+langchain-openai
+langchain-community
+python-dotenv
+websockets
+tiktoken

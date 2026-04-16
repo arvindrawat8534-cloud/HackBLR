@@ -1,0 +1,7 @@
+{
+  "name": "hackblr-root",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "cd voice-dev-agent/frontend && npm run dev"
+  }
+}
